@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2> Contact-us Page </h2>
+<form action="/contact" method='POST'>
+  <div>
+    <label> Name: </label>
+    <input type="text" name="name" placeholder="Enter you Name">
+  </div>
+
+  <div>
+    <label> Email: </label>
+    <input type="email" name="email" placeholder="Enter you Email">
+  </div>
+
+  <div>
+    <label> Age: </label>
+    <input type="number" name="age" placeholder="Enter you Age">
+  </div>
+
+
+  <button type="submit">Register</button>
+</form>
+<div>{{name}}</div>
+{% endblock %}
