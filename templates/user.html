@@ -1,0 +1,21 @@
+a
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Users</title>
+</head>
+<body>
+
+    <h1>Users List</h1>
+
+    {% for usr in users %}
+    <div>
+        <h3>{{ usr.name }}</h3>
+        <p>{{ usr.email }}</p>
+        <p>{{ usr.age }}</p>
+    </div>
+    {% endfor %}
+
+</body>
+</html>
